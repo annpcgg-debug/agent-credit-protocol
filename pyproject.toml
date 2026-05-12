@@ -1,0 +1,16 @@
+[project]
+name = "agent-credit-protocol"
+version = "0.1.0"
+description = "Minimal slashing protocol for verifiable AI-agent failures."
+requires-python = ">=3.10"
+authors = [
+  { name = "Agent Credit Protocol Maintainers" }
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
